@@ -19,7 +19,7 @@
     "@picocss/pico": "^2.1.1"
   },
   "devDependencies": {
-    "@pinia/testing": "^2.0.2",
+    "@pinia/testing": "^2.0.3",
     "@types/node": "^26.6.6",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vitest/coverage-v8": "^5.1.2",
